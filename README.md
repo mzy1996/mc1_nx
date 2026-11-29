@@ -1,7 +1,6 @@
 # Modern Combat: Sandstorm HD — Nintendo Switch
-# 现代战争：沙漠风暴 HD — Nintendo Switch 移植（1.0.0）
 
-**[English](README.md) | [中文](README.zh-CN.md)**
+**English | [中文](README.zh-CN.md)**
 
 An unofficial port of Gameloft's *Modern Combat: Sandstorm HD* (Android
 **armeabi**, Xperia Play build, versionName 3.4.2) to the Nintendo Switch,

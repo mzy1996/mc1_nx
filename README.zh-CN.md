@@ -1,6 +1,6 @@
 # 现代战争：沙漠风暴 HD — Nintendo Switch 移植（1.0.0）
 
-**[English](README.md) | [中文](README.zh-CN.md)**
+**中文 | [English](README.md)**
 
 Gameloft《现代战争：沙漠风暴 HD》（Android **armeabi**，Xperia Play 版，
 versionName 3.4.2）的 Switch 非官方移植。游戏自带的 32 位引擎以
