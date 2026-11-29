@@ -1,0 +1,46 @@
+# Build outputs
+build/
+dist/*.zip
+*.elf
+*.nro
+*.nsp
+*.nso
+*.nacp
+*.build
+launcher/build/
+launcher/romfs/
+
+# Logs, captures and dumps
+*.log
+debug*.log
+capture-*.bmp
+capture-*.png
+*.ppm
+*_listing.txt
+strings_*.txt
+nm_*.txt
+imports_*.txt
+dynsyms_*.txt
+
+# Game content: never redistributed
+gameloft/
+*.apk
+*.ipa
+*.mp4
+*.mjpeg
+libsandstorm.so
+classes.dex
+*.pak
+*.header
+
+# Third-party trees used only to build
+deps/
+portlibs32/
+repo/
+_mesasrc/
+__pycache__/
+*.pyc
+
+# Extracted data trees (original / Chinese fixed APK)
+gameloft_zh/
+backup_mc1/

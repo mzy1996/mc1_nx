@@ -1,0 +1,12 @@
+gameloft/games/sandstorm/sandstorm/data_characters.pak zip entries=  469 stored=   14070935 decompressed=   28416791
+gameloft/games/sandstorm/sandstorm/data_common.pak zip entries=  558 stored=   20742868 decompressed=   37933190
+gameloft/games/sandstorm/sandstorm/data_effects.pak zip entries=   18 stored=     131818 decompressed=     337876
+gameloft/games/sandstorm/sandstorm/data_objects.pak zip entries=  382 stored=    2094805 decompressed=    9273821
+gameloft/games/sandstorm/sandstorm/data_scenes.pak zip entries= 1059 stored=   14750412 decompressed=   37997937
+gameloft/games/sandstorm/sandstorm/data_skybox.pak zip entries=   17 stored=     428152 decompressed=     761104
+gameloft/games/sandstorm/sandstorm/data_vehicles.pak zip entries=   61 stored=    2314409 decompressed=    8210575
+gameloft/games/sandstorm/sandstorm/data_weapons.pak zip entries=  146 stored=     727034 decompressed=    1965441
+gameloft/games/sandstorm/sandstorm/gll_font.pak gll entries=   28 stored=    1133545 decompressed=    7385310
+gameloft/games/sandstorm/sandstorm/gll_res.pak gll entries=    8 stored=    2165935 decompressed=   14702550
+gameloft/games/sandstorm/sandstorm/gll_str.pak gll entries=   12 stored=      18543 decompressed=      41735
+gameloft/games/sandstorm/sandstorm/sfx.pak zip entries=  502 stored=   41984418 decompressed=   42399825
