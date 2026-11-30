@@ -441,9 +441,6 @@ void mc1_input_poll(Mc1Engine *eng) {
   if (pt_on(PT_CROUCH)) held_set(&s_crouch, (held & HidNpadButton_B) != 0);
   if (!(prev & HidNpadButton_ZL) && (held & HidNpadButton_ZL)) {
     if (pt_on(PT_AIM)) gesture_tap(6, 27, &s_pt[PT_AIM], 4);
-    /* Keep tracing the frames after aiming: if the HUD paints something odd
-     * there, the log still has the draws for a bug report. */
-    mc1_gl_trace(2500);
   }
   if (!(prev & HidNpadButton_Y) && (held & HidNpadButton_Y))
     if (pt_on(PT_WEAPON)) gesture_tap(0, 21, &s_pt[PT_WEAPON], 3); /* reload */
@@ -498,6 +495,7 @@ void mc1_input_poll(Mc1Engine *eng) {
   gestures_tick();
   virtual_stick(sticks[0], sticks[1]);
   look_touch(sticks[2], sticks[3]);
+
   touch_panel();
 
   /* R + L + Minus: save the next frame as capture-NNN.bmp. */

@@ -215,6 +215,7 @@ void mc1_gl_capture(void) {
   debugPrintf("[gl] capture requested\n");
 }
 
+
 void mc1_gl_swap(void) {
   static int first = 1;
   if (first) {

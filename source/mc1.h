@@ -61,6 +61,7 @@ void mc1_gl_trace(int draws);
 /* mc1_gl.c: frame boundary counter for the trace lines. */
 void mc1_gl_frame_tick(void);
 
+
 int mc1_gl_init(void);
 void mc1_gl_swap(void);
 void mc1_gl_set_interval(int interval);

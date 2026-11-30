@@ -48,9 +48,9 @@ static const CfgOpt k_opts[] = {
      "# COMBINE does not work on ES 1 here). Off: the engine's own materials, which\n"
      "# leave the models/weapon white on this driver.", CFG_BOOL, NULL, &g_mc1_cfg.model_fix,
      0, 0, 0, 0},
-    {"debug", "gl_log", "true",
-     "Log every distinct GL draw state, texture upload and material decision (very\n"
-     "# verbose: only for bring-up).", CFG_BOOL, NULL, &g_mc1_cfg.gl_log, 0, 0, 0, 0},
+    {"debug", "gl_log", "false",
+     "Log every distinct GL draw state, texture upload and material decision. Very\n"
+     "# verbose and it costs frame time: turn it on only to file a bug report.", CFG_BOOL, NULL, &g_mc1_cfg.gl_log, 0, 0, 0, 0},
     {"display", "render_size", "854x480",
      "The resolution the game is told to lay its HUD out for. 854x480 is the size\n"
      "# this engine\'s layout assumes (the port scales the picture to the window);\n"

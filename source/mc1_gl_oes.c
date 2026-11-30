@@ -243,6 +243,10 @@ void mc1_gl_trace(int draws) { s_trace_left = draws > 0 ? draws : 0; }
 void mc1_gl_frame_tick(void) { s_frame_no++; }
 
 static void draw_state(const char *what, int count) {
+  /* Off by default: the state queries below cost about ten GL calls per draw,
+   * which the game cannot spare at 60 fps. [debug] gl_log turns them back on. */
+  if (!g_mc1_cfg.gl_log && !s_trace_left)
+    return;
   if (!s_trace_left && s_draw_logged >= 96)
     return; /* the dedup table is full; tracing keeps going regardless */
   typedef unsigned char (*isen_fn)(unsigned);
